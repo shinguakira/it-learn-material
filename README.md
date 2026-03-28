@@ -21,3 +21,5 @@ A comprehensive web development learning resource available in multiple language
 ## Contributing
 
 Each language folder (`en/`, `ja/`, `ph/`) mirrors the same structure. Use `node sync.js` to ensure all language folders stay in sync.
+
+## Added by John Wanjiku
