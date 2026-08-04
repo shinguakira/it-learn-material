@@ -27,3 +27,10 @@ go run .
 ```
 
 It creates any missing folders and a translation placeholder for every `en/` page that a language folder does not have yet, then reports orphaned entries (files that exist in `ja/` or `ph/` but no longer in `en/`). Existing translations are never overwritten. Requires [Go](https://go.dev/dl/) 1.26 or newer.
+
+## Learners
+
+| Learner | Country | URL |
+|---------|---------|-----|
+| Mark | 🇵🇭 Philippines | — |
+| John Wanjiku | 🇰🇪 Kenya | [github.com/littlejohnny609-hash](https://github.com/littlejohnny609-hash) |
