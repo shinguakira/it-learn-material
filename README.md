@@ -20,4 +20,10 @@ A comprehensive web development learning resource available in multiple language
 
 ## Contributing
 
-Each language folder (`en/`, `ja/`, `ph/`) mirrors the same structure. Use `node sync.js` to ensure all language folders stay in sync.
+Each language folder (`en/`, `ja/`, `ph/`) mirrors the same structure. Run the sync tool from the repository root to ensure all language folders stay in sync:
+
+```bash
+go run .
+```
+
+It creates any missing folders and a translation placeholder for every `en/` page that a language folder does not have yet, then reports orphaned entries (files that exist in `ja/` or `ph/` but no longer in `en/`). Existing translations are never overwritten. Requires [Go](https://go.dev/dl/) 1.26 or newer.
