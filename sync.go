@@ -30,7 +30,7 @@ const placeholderTemplate = "# %s\n" +
 	"\n" +
 	"> **This file needs to be translated to %s.**\n" +
 	">\n" +
-	"> Source: [`%s/%s`](../../../%s/%s)\n" +
+	"> Source: [`%s/%s`](%s%s/%s)\n" +
 	"\n" +
 	"*Translation pending...*\n"
 
@@ -111,7 +111,11 @@ func createPlaceholder(relFilePath, lang string) string {
 		}
 	}
 
-	return fmt.Sprintf(placeholderTemplate, title, label, sourceLang, relFilePath, sourceLang, relFilePath)
+	// Climb out of the language folder before descending into the source one:
+	// one ".." per path segment, so the link works at any nesting depth.
+	upToRoot := strings.Repeat("../", strings.Count(relFilePath, "/")+1)
+
+	return fmt.Sprintf(placeholderTemplate, title, label, sourceLang, relFilePath, upToRoot, sourceLang, relFilePath)
 }
 
 func sync(root string) error {
