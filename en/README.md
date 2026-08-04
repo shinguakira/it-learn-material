@@ -21,6 +21,8 @@ Welcome to the IT Learning Material! This guide covers full-stack web developmen
 
 Use these pages to look up concepts, syntax, and examples as you work through the tasks above.
 
+- [Languages Overview](languages.md) — which language is used where in web dev (HTML/CSS/JS/TS, Python, Java, Go, Rust, etc.)
+
 ### [Frontend](frontend/)
 - [HTML](frontend/html/) — Structure of web pages
 - [CSS](frontend/css/) — Styling and layout

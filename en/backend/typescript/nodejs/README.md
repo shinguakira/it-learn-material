@@ -12,6 +12,10 @@ Node.js is a JavaScript runtime built on Chrome's V8 engine for building server-
 - HTTP server basics
 - Environment variables and configuration
 
+## Topics
+
+- [Package Managers](package-managers.md) — npm, Yarn, pnpm, Bun, Deno
+
 ## Content
 
-*Coming soon...*
+*More coming soon...*
