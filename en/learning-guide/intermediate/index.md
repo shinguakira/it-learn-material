@@ -2,33 +2,34 @@
 
 [← Back to Learning Guide](../README.md)
 
-Build on your fundamentals with more advanced challenges.
+You have a working TaskFlow app from the [Beginner](../beginner/index.md) track: a React frontend, a Hono API, and a shared type between them. It works — but nothing stops you from breaking it.
 
-## TypeScript Tasks
+This track is about everything that turns working code into code a team can maintain: knowing what your tools actually check, enforcing rules, storing data properly, testing at three levels, and automating all of it.
 
-> Reference: [TypeScript](../../frontend/typescript/) — Learn about typed JavaScript
+Complete these tasks in order. Each one continues the same project.
 
-- [ ] Set up a TypeScript project with `tsconfig.json`
-- [ ] Rewrite a JavaScript file to TypeScript with type annotations
-- [ ] Create an interface for a data model (e.g., User, Product)
-- [ ] Use generics in a utility function
+## Tasks
 
-## React Tasks
+- [0. Compile & Static Analysis](0-compile-and-static-analysis.md) — What `tsc` really does, and why a green build proves nothing
+- [1. Coding Rules with ESLint](1-eslint-coding-rules.md) — Flat config, type-aware rules, and where formatting stops
+- [2. Database & Migrations with Prisma](2-database-migrations-prisma.md) — Replace the JSON file, then evolve the schema safely
+- [3. Testing the Backend](3-testing-the-backend.md) — Vitest, in-process route tests, isolated test data
+- [4. Testing the Frontend](4-testing-the-frontend.md) — Testing Library, mocked APIs, the states users actually hit
+- [5. E2E Testing](5-e2e-testing.md) — Playwright against the real browser, real API and real database
+- [6. CI/CD](6-ci-cd.md) — Run every check on every push, and deploy only what passes
 
-> Reference: [React](../../frontend/typescript/react/) — Learn about UI components
+## What You'll Add to TaskFlow
 
-- [ ] Create a React app with `create-react-app` or Vite
-- [ ] Build a reusable component (e.g., Card, Button)
-- [ ] Use `useState` to manage component state
-- [ ] Use `useEffect` to fetch data from an API
-- [ ] Add routing with React Router
+| Area | Before | After |
+|------|--------|-------|
+| Type safety | `npm run build` ignores type errors | `typecheck` runs separately and blocks merges |
+| Code rules | Formatting only | Type-aware linting that catches real bugs |
+| Storage | `data/tasks.json` | SQLite via Prisma, with a migration history |
+| Backend tests | `curl` by hand | Vitest, including every error path |
+| Frontend tests | Clicking around | Testing Library, including loading and error states |
+| Full-stack tests | Hoping | Playwright driving a real browser |
+| Release | Manual, when you remember | Automatic on every push, gated by every check |
 
-## Backend Tasks
+## Where to Go Next
 
-> Reference: [Node.js](../../backend/typescript/nodejs/) | [Express](../../backend/typescript/express/) | [Databases](../../backend/common/databases/)
-
-- [ ] Create a basic Node.js HTTP server
-- [ ] Set up an Express app with routes
-- [ ] Build a REST API with GET, POST, PUT, DELETE endpoints
-- [ ] Connect to a database (PostgreSQL or MongoDB)
-- [ ] Add input validation and error handling
+Once these are done, the natural next steps are authentication and authorization, structured logging and monitoring, caching, and running the app in [Docker](../../infrastructure/docker/).
