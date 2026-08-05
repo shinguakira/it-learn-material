@@ -1,7 +1,7 @@
-# languages
+# common/
 
 > **This file needs to be translated to Filipino.**
 >
-> Source: [`en/languages.md`](../en/languages.md)
+> Source: [`en/common/README.md`](../../en/common/README.md)
 
 *Translation pending...*
