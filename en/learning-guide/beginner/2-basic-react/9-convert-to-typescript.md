@@ -190,4 +190,7 @@ You've built a complete task management app with React and TypeScript! You can n
 - Write clean code with Prettier and ESLint
 - Define types and convert JavaScript to TypeScript
 
+Your app is complete — but every task lives only in your own browser. Next you build the server that will hold them.
+
 > Previous: [8. Prettier & ESLint](8-prettier-eslint.md)
+> Next section: [3. Basic Backend](../3-basic-backend/0-setup-node-typescript.md)
