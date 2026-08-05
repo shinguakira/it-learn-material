@@ -17,7 +17,7 @@ Palakasin ang iyong pundasyon gamit ang mas advanced na mga challenge.
 
 > Sanggunian: [React](../../frontend/typescript/react/) — Alamin ang tungkol sa UI components
 
-- [ ] Gumawa ng React app gamit ang `create-react-app` o Vite
+- [ ] Gumawa ng React app gamit ang Vite
 - [ ] Gumawa ng reusable component (hal., Card, Button)
 - [ ] Gumamit ng `useState` para pamahalaan ang component state
 - [ ] Gumamit ng `useEffect` para mag-fetch ng data mula sa API

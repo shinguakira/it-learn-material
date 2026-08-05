@@ -17,7 +17,7 @@
 
 > 参照：[React](../../frontend/typescript/react/) — UIコンポーネントを学ぶ
 
-- [ ] `create-react-app` またはViteでReactアプリを作成する
+- [ ] ViteでReactアプリを作成する
 - [ ] 再利用可能なコンポーネント（例：Card、Button）を作る
 - [ ] `useState` でコンポーネントの状態を管理する
 - [ ] `useEffect` でAPIからデータを取得する
