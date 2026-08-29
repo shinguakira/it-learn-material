@@ -17,7 +17,7 @@ Inside each language folder, material is grouped by section, and `README.md` at 
 | Folder | Holds |
 |--------|-------|
 | `dev/` | Web development — the learning guide and all reference pages |
-| `job-market/` | Placeholder — scaffolded, nothing written yet |
+| `job-market/` | What employers hire for, one folder per country — `japan/` so far |
 | `product-idea/` | Placeholder — scaffolded, nothing written yet |
 
 `sync.go` mirrors the folder structure of `en/` into `ja/` and `ph/`, creating placeholder pages for anything not translated yet.

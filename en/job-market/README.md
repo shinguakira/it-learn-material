@@ -2,8 +2,8 @@
 
 [← Back to Home](../README.md)
 
-Placeholder. Nothing has been written for this section yet.
+What employers actually hire for, country by country. One folder per country.
 
 ## Topics
 
-*To be added.*
+- [Japan](japan/) — 🇯🇵 SIer, product companies, and the stacks each hires for

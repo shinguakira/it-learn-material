@@ -2,8 +2,8 @@
 
 [← Bumalik sa Home](../README.md)
 
-Placeholder. Wala pang nakasulat sa section na ito.
+Kung ano talaga ang hinahanap ng mga employer, bawat bansa. Isang folder kada bansa.
 
 ## Mga Paksa
 
-*Idadagdag pa.*
+- [Japan](japan/) — 🇯🇵 SIer, mga product company, at ang stack na hinahanap ng bawat isa
