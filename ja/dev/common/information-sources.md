@@ -1,6 +1,6 @@
 # 技術情報をどこから集めるか
 
-[← 共通に戻る](README.md) | [← ホームに戻る](../README.md)
+[← 共通に戻る](README.md) | [← 開発に戻る](../README.md)
 
 ![Qiita](https://img.shields.io/badge/Qiita-55C500?style=flat-square&logo=qiita&logoColor=white)
 ![Zenn](https://img.shields.io/badge/Zenn-3EA8FF?style=flat-square&logo=zenn&logoColor=white)

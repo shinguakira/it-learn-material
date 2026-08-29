@@ -1,6 +1,6 @@
 # Design
 
-[← Back to AI-Driven Development](../README.md) | [← Back to Home](../../README.md)
+[← Back to AI-Driven Development](../README.md) | [← Back to Development](../../README.md)
 
 AI agents write code fast, but "make it look good" is where they drift the most. These pages cover how to constrain that.
 

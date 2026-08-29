@@ -1,6 +1,6 @@
 # Common
 
-[← Bumalik sa Home](../README.md)
+[← Bumalik sa Development](../README.md)
 
 Cross-cutting na reference material — mga paksang hindi nabibilang sa frontend, sa backend, o sa kahit anong partikular na tool.
 

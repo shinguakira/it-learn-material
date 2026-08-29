@@ -1,6 +1,6 @@
 # Mga UI Library — Pagtaas ng Pinakamababang Antas ng Disenyo
 
-[← Bumalik sa Design](README.md) | [← Bumalik sa Home](../../README.md)
+[← Bumalik sa Design](README.md) | [← Bumalik sa Development](../../README.md)
 
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
 ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)

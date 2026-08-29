@@ -1,6 +1,6 @@
 # Frontend
 
-[← Bumalik sa Home](../README.md)
+[← Bumalik sa Development](../README.md)
 
 Ang frontend development ay nakatuon sa pagbuo ng user interface at karanasan ng mga web application.
 

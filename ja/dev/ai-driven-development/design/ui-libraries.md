@@ -1,6 +1,6 @@
 # UIライブラリ — デザインの下限を引き上げる
 
-[← デザインに戻る](README.md) | [← ホームに戻る](../../README.md)
+[← デザインに戻る](README.md) | [← 開発に戻る](../../README.md)
 
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
 ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)

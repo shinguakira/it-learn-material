@@ -1,6 +1,6 @@
 # UI Libraries — Raising the Design Floor
 
-[← Back to Design](README.md) | [← Back to Home](../../README.md)
+[← Back to Design](README.md) | [← Back to Development](../../README.md)
 
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
 ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)

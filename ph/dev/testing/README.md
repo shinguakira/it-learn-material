@@ -1,6 +1,6 @@
 # Testing
 
-[← Bumalik sa Home](../README.md)
+[← Bumalik sa Development](../README.md)
 
 Tinitiyak ng testing na gumagana nang tama ang iyong application at tumutulong sa pag-iwas sa mga regression.
 

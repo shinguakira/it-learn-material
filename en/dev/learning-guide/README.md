@@ -1,6 +1,6 @@
 # Learning Guide
 
-[← Back to Home](../README.md)
+[← Back to Development](../README.md)
 
 Practical task challenges to build your skills step by step.
 

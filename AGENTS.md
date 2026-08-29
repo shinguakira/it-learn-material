@@ -73,6 +73,8 @@ Match the surrounding pages. Existing material is the reference, not this list.
 | `ja/` | `[← フロントエンドに戻る](../README.md)` |
 | `ph/` | `[← Bumalik sa Frontend](../README.md)` |
 
+The last hop of a breadcrumb inside `dev/` is the section index, labelled **Development** / **開発** / **Development** — not "Home". Only `<lang>/dev/README.md` links back to Home, because only it sits directly under the language root.
+
 **Section headings** — `## Topics` / `## トピック` / `## Mga Paksa`
 
 **Filipino pages** keep technical terms in English (`component`, `deployment`, `unit testing`). Only the prose around them is translated.

@@ -1,6 +1,6 @@
 # Gabay sa Pag-aaral
 
-[← Bumalik sa Home](../README.md)
+[← Bumalik sa Development](../README.md)
 
 Mga praktikal na task challenge para paunlarin ang iyong mga kasanayan nang hakbang-hakbang.
 

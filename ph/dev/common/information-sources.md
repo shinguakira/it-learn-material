@@ -1,6 +1,6 @@
 # Saan Kumuha ng Technical na Impormasyon
 
-[← Bumalik sa Common](README.md) | [← Bumalik sa Home](../README.md)
+[← Bumalik sa Common](README.md) | [← Bumalik sa Development](../README.md)
 
 ![Qiita](https://img.shields.io/badge/Qiita-55C500?style=flat-square&logo=qiita&logoColor=white)
 ![Zenn](https://img.shields.io/badge/Zenn-3EA8FF?style=flat-square&logo=zenn&logoColor=white)

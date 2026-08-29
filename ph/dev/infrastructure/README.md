@@ -1,6 +1,6 @@
 # Infrastructure
 
-[← Bumalik sa Home](../README.md)
+[← Bumalik sa Development](../README.md)
 
 Ang infrastructure ay sumasaklaw sa mga cloud service, containerization, at CI/CD pipeline para sa pag-deploy at pamamahala ng mga application.
 
