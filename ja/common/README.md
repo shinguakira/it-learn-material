@@ -1,7 +1,10 @@
-# common/
+# 共通
 
-> **This file needs to be translated to Japanese.**
->
-> Source: [`en/common/README.md`](../../en/common/README.md)
+[← ホームに戻る](../README.md)
 
-*Translation pending...*
+分野をまたぐリファレンス — フロントエンド、バックエンド、特定のツールのどれにも属さないトピックをまとめています。
+
+## トピック
+
+- [プログラミング言語の全体像](languages.md) — Web開発でどの言語がどこで使われ、誰が使い、なぜ選ばれるのか
+- [情報収集先](information-sources.md) — 技術情報をどこから集めるか。日本のQiita、Zenn、connpassを含む

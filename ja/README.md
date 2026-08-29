@@ -21,6 +21,10 @@ IT学習教材へようこそ！このガイドはフルスタックWeb開発を
 
 タスクを進めながら、コンセプト・構文・例を確認するためにこちらを参照してください。
 
+### [共通](common/)
+- [プログラミング言語の全体像](common/languages.md) — Web開発でどの言語がどこで使われるか（HTML/CSS/JS/TS、Python、Java、Go、Rustなど）
+- [情報収集先](common/information-sources.md) — 技術情報をどこから集めるか（Qiita、Zenn、connpassほか）
+
 ### [フロントエンド](frontend/)
 - [HTML](frontend/html/) — Webページの構造
 - [CSS](frontend/css/) — スタイリングとレイアウト
@@ -44,3 +48,7 @@ IT学習教材へようこそ！このガイドはフルスタックWeb開発を
 ### [テスト](testing/)
 - [ユニットテスト](testing/unit-testing/) — 個々のコンポーネントのテスト
 - [E2Eテスト](testing/e2e-testing/) — エンドツーエンドテスト
+
+### [AI駆動開発](ai-driven-development/)
+- [デザイン](ai-driven-development/design/) — AIが生成するUIの一貫性を保つ
+  - [UIライブラリ](ai-driven-development/design/ui-libraries.md) — shadcn/ui、MUI、Chakra UI

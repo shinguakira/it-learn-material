@@ -23,6 +23,7 @@ Use these pages to look up concepts, syntax, and examples as you work through th
 
 ### [Common](common/)
 - [Languages Overview](common/languages.md) — which language is used where in web dev (HTML/CSS/JS/TS, Python, Java, Go, Rust, etc.)
+- [Information Sources](common/information-sources.md) — where to gather technical information (Qiita, Zenn, connpass, and more)
 
 ### [Frontend](frontend/)
 - [HTML](frontend/html/) — Structure of web pages
@@ -47,3 +48,7 @@ Use these pages to look up concepts, syntax, and examples as you work through th
 ### [Testing](testing/)
 - [Unit Testing](testing/unit-testing/) — Testing individual components
 - [E2E Testing](testing/e2e-testing/) — End-to-end testing
+
+### [AI-Driven Development](ai-driven-development/)
+- [Design](ai-driven-development/design/) — Keeping AI-generated interfaces consistent
+  - [UI Libraries](ai-driven-development/design/ui-libraries.md) — shadcn/ui, MUI, Chakra UI

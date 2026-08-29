@@ -16,6 +16,7 @@ A comprehensive web development learning resource available in multiple language
 - **Backend** — Node.js, Express, Databases
 - **Infrastructure** — AWS, Azure, Docker, CI/CD
 - **Testing** — Unit Testing, E2E Testing
+- **AI-Driven Development** — Design with UI Libraries
 - **Learning Guide** — Beginner Tasks, Intermediate Tasks
 
 ## Contributing

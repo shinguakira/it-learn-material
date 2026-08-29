@@ -21,6 +21,10 @@ Maligayang pagdating sa IT Learning Material! Ang gabay na ito ay sumasaklaw sa 
 
 Gamitin ang mga pahina na ito para tingnan ang mga konsepto, syntax, at halimbawa habang ginagawa mo ang mga task sa itaas.
 
+### [Common](common/)
+- [Overview ng mga Programming Language](common/languages.md) — kung saan ginagamit ang bawat language sa web dev (HTML/CSS/JS/TS, Python, Java, Go, Rust, atbp.)
+- [Mga Pinagkukunan ng Impormasyon](common/information-sources.md) — saan kumuha ng technical na impormasyon (Qiita, Zenn, connpass, at iba pa)
+
 ### [Frontend](frontend/)
 - [HTML](frontend/html/) — Istraktura ng mga web page
 - [CSS](frontend/css/) — Pag-istilo at layout
@@ -44,3 +48,7 @@ Gamitin ang mga pahina na ito para tingnan ang mga konsepto, syntax, at halimbaw
 ### [Testing](testing/)
 - [Unit Testing](testing/unit-testing/) — Pagsubok sa mga indibidwal na bahagi
 - [E2E Testing](testing/e2e-testing/) — End-to-end na pagsubok
+
+### [AI-Driven Development](ai-driven-development/)
+- [Design](ai-driven-development/design/) — Pagpapanatiling consistent ng mga interface na ginawa ng AI
+  - [Mga UI Library](ai-driven-development/design/ui-libraries.md) — shadcn/ui, MUI, Chakra UI

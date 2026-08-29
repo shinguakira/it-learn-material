@@ -1,7 +1,10 @@
-# common/
+# Common
 
-> **This file needs to be translated to Filipino.**
->
-> Source: [`en/common/README.md`](../../en/common/README.md)
+[← Bumalik sa Home](../README.md)
 
-*Translation pending...*
+Cross-cutting na reference material — mga paksang hindi nabibilang sa frontend, sa backend, o sa kahit anong partikular na tool.
+
+## Mga Paksa
+
+- [Overview ng mga Programming Language](languages.md) — kung saan ginagamit ang bawat language sa web development, sino ang gumagamit, at bakit
+- [Mga Pinagkukunan ng Impormasyon](information-sources.md) — saan kumuha ng technical na impormasyon, kasama ang Qiita, Zenn, at connpass ng Japan
