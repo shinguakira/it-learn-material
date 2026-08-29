@@ -48,6 +48,14 @@ Filipino readers learn about Qiita in Filipino. Japanese readers learn about Phi
 
 `sync.go` writes `*Translation pending...*` stubs so that new `en/` pages show up in every language folder immediately. That marker means **"pre-existing backlog"**, not "acceptable end state for new work". Anything you create must be real content in all three folders before you are done.
 
+### Raw research notes
+
+`ja/job-market/uzbekistan/` holds unedited Japanese notes whose filenames begin with `NEEDS-CHECK-`. They are source material awaiting verification, not pages.
+
+They deliberately exist in one language folder only, so `go run .` reports them as orphans under `[JA]`. **Those nine orphan warnings are expected** — they are the one exception to the "no orphan warnings" check below. Do not mirror them into `en/` or `ph/`, and do not translate them. When a note has been verified, write a real page from it in all three languages and delete the note.
+
+Two of them name real individuals, one being a hiring assessment of a named interview candidate. Neither may be republished as teaching material.
+
 ---
 
 ## Workflow for adding a page
