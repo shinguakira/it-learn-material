@@ -1,7 +1,0 @@
-# 5-config-and-proxy
-
-> **This file needs to be translated to Japanese.**
->
-> Source: [`en/learning-guide/beginner/4-basic-web-app/5-config-and-proxy.md`](../../../../en/learning-guide/beginner/4-basic-web-app/5-config-and-proxy.md)
-
-*Translation pending...*

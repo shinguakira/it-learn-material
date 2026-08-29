@@ -12,6 +12,8 @@ A comprehensive web development learning resource available in multiple language
 
 ## Topics Covered
 
+### Development — `dev/`
+
 - **Frontend** — HTML, CSS, JavaScript, TypeScript, React
 - **Backend** — Node.js, Express, Databases
 - **Infrastructure** — AWS, Azure, Docker, CI/CD
@@ -21,7 +23,7 @@ A comprehensive web development learning resource available in multiple language
 
 ## Contributing
 
-Each language folder (`en/`, `ja/`, `ph/`) mirrors the same structure.
+Each language folder (`en/`, `ja/`, `ph/`) mirrors the same structure, with material grouped by section below it — `dev/` today.
 
 ## Learners
 

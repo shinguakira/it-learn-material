@@ -12,6 +12,12 @@ A multi-language web development learning resource. Three language folders hold 
 | `ja/` | Japanese | Translation |
 | `ph/` | Filipino | Translation |
 
+Inside each language folder, material is grouped by section, and `README.md` at the language root is a thin landing page that links to them. There is one section today:
+
+| Folder | Holds |
+|--------|-------|
+| `dev/` | Web development — the learning guide and all reference pages |
+
 `sync.go` mirrors the folder structure of `en/` into `ja/` and `ph/`, creating placeholder pages for anything not translated yet.
 
 ```bash
@@ -44,12 +50,12 @@ Filipino readers learn about Qiita in Filipino. Japanese readers learn about Phi
 
 ## Workflow for adding a page
 
-1. Write the page in `en/`.
+1. Write the page in `en/dev/`.
 2. Run `go run .` to create the `ja/` and `ph/` entries.
 3. **Replace both generated placeholders with real translations.**
 4. Update the indexes — all of them:
    - `README.md` (root) — "Topics Covered" list
-   - `en/README.md`, `ja/README.md`, `ph/README.md` — the section list
+   - `en/dev/README.md`, `ja/dev/README.md`, `ph/dev/README.md` — the section list
    - the parent folder's `README.md` in each language
 5. Run `go run .` again and confirm `All language folders are in sync!` with no orphan warnings.
 
@@ -71,7 +77,7 @@ Match the surrounding pages. Existing material is the reference, not this list.
 
 **Filipino pages** keep technical terms in English (`component`, `deployment`, `unit testing`). Only the prose around them is translated.
 
-**Content pages** follow `en/common/languages.md`: shields.io badges under the title, `---` separators between groups, and entries of about three to four lines each. Keep it dense; this is reference material, not a tutorial.
+**Content pages** follow `en/dev/common/languages.md`: shields.io badges under the title, `---` separators between groups, and entries of about three to four lines each. Keep it dense; this is reference material, not a tutorial.
 
 ---
 

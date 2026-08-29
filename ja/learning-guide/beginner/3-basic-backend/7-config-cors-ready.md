@@ -1,7 +1,0 @@
-# 7-config-cors-ready
-
-> **This file needs to be translated to Japanese.**
->
-> Source: [`en/learning-guide/beginner/3-basic-backend/7-config-cors-ready.md`](../../../../en/learning-guide/beginner/3-basic-backend/7-config-cors-ready.md)
-
-*Translation pending...*
