@@ -12,11 +12,13 @@ A multi-language web development learning resource. Three language folders hold 
 | `ja/` | Japanese | Translation |
 | `ph/` | Filipino | Translation |
 
-Inside each language folder, material is grouped by section, and `README.md` at the language root is a thin landing page that links to them. There is one section today:
+Inside each language folder, material is grouped by section, and `README.md` at the language root is a thin landing page that links to them:
 
 | Folder | Holds |
 |--------|-------|
 | `dev/` | Web development — the learning guide and all reference pages |
+| `job-market/` | Placeholder — scaffolded, nothing written yet |
+| `product-idea/` | Placeholder — scaffolded, nothing written yet |
 
 `sync.go` mirrors the folder structure of `en/` into `ja/` and `ph/`, creating placeholder pages for anything not translated yet.
 
@@ -73,7 +75,7 @@ Match the surrounding pages. Existing material is the reference, not this list.
 | `ja/` | `[← フロントエンドに戻る](../README.md)` |
 | `ph/` | `[← Bumalik sa Frontend](../README.md)` |
 
-The last hop of a breadcrumb inside `dev/` is the section index, labelled **Development** / **開発** / **Development** — not "Home". Only `<lang>/dev/README.md` links back to Home, because only it sits directly under the language root.
+The last hop of a breadcrumb inside a section is that section's own index, not "Home" — pages under `dev/` end at **Development** / **開発** / **Development**. Only a section's top-level `README.md` links back to Home, because only those sit directly under the language root.
 
 **Section headings** — `## Topics` / `## トピック` / `## Mga Paksa`
 
