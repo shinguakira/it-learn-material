@@ -2,8 +2,8 @@
 
 [← Bumalik sa Home](../README.md)
 
-Placeholder. Wala pang nakasulat sa section na ito.
+Paano isipin kung ano ang gagawin, at paano ito kikita.
 
 ## Mga Paksa
 
-*Idadagdag pa.*
+- [Fundamentals](fundamentals.md) — ang limang uri ng IT product, sino ang nagbabayad sa bawat isa, at kung sales o advertising ba ang nagdadala ng customer

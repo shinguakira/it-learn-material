@@ -23,11 +23,19 @@ A comprehensive web development learning resource available in multiple language
 
 ### Job Market — `job-market/`
 
-*Placeholder — not written yet.*
+One folder per country, covering what employers there actually hire for.
+
+- **Japan** — SIer vs product companies, and the tech stack each one asks for
 
 ### Product Idea — `product-idea/`
 
-*Placeholder — not written yet.*
+How to think about what to build, and how it pays for itself.
+
+- **Business Efficiency** — worth the time and labour cost it saves, and priced against that
+- **Entertainment** — games and leisure, bought by consumers
+- **Developer Tools** — OSS libraries and plugins for existing apps
+- **Ad-Funded & Matching** — selling attention, or replacing an ad budget with pay-per-result
+- **Useful but Neither** — commission marketplaces such as ride-hailing and matching apps
 
 ## Contributing
 
