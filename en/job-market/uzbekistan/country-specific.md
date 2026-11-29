@@ -48,9 +48,34 @@ The currency changes with the posting or the document. International aggregates 
 
 ## How job-ad vocabulary is used — intern
 
-**`intern` does not refer only to student positions.** It is also used for openings aimed at people with no experience.
+**`intern` does not refer only to student positions.** It is also used for openings aimed at people with no experience, and sometimes for an unpaid course rather than a position at all.
 
-> This item is not from a public document. It was shared as local knowledge.
+### An unpaid course posted as a vacancy — Itransition
+
+An `intern` listing on hh.uz can be an unpaid course rather than a job. Itransition posts 13 vacancies in Uzbekistan, four of which are these (as of 29 November 2026). The listing counts are on [Job Platforms](job-platforms.md).
+
+| Vacancy | Posted by |
+|---|---|
+| [Intern .NET Developer](https://hh.uz/vacancy/134880338) | Itransition |
+| [Intern Front-end Developer](https://hh.uz/vacancy/134880323) | Itransition |
+| [Software QA Engineer Intern](https://hh.uz/vacancy/139928583) | a1qa (ООО ITRANSITION) |
+| [Software QA Engineer/Intern (AI-Powered)](https://hh.uz/vacancy/139545583) | a1qa (ООО ITRANSITION) |
+
+What the postings state:
+
+- `бесплатная стажировка` / `free internship program` — unpaid
+- Enrolment requires passing a selection test (`отборочное тестирование` / `selection test`)
+- The content is lectures, hands-on practice, self-study, team work and building a web application
+- The experience field reads `не требуется` and the salary field is empty
+- The .NET and Frontend ones require fluent Russian; the QA one requires intermediate English
+- The salary, career-grade system, English courses and sports reimbursement listed under "Мы предлагаем / We offer" are the terms employees get
+
+**Nothing in the postings says that finishing leads to a job.** What they offer is a place on the course.
+
+> The two points below are not from a public document. They were shared as local knowledge.
+>
+> - That `intern` is also used for openings aimed at people with no experience.
+> - That passing the selection test and finishing the course is not a commitment to hire. It works more like a certificate, and you wait until an opening matches.
 
 ---
 
@@ -61,3 +86,4 @@ The currency changes with the posting or the document. International aggregates 
 - [Uzbekistan — E-Invoicing & E-Reporting Country Booklet (VATupdate)](https://www.vatupdate.com/2026/07/09/uzbekistan-e-invoicing-e-reporting-country-booklet/)
 - [Electronic tax services in Uzbekistan (tax-legal.uz)](https://tax-legal.uz/en/electronic-tax-services/)
 - [Subsidy for IT Park member education companies (it-park.uz)](https://www.it-park.uz/en/itpark/news/the-contribution-of-resident-educational-companies-to-the-it-sector-of-uzbekistan)
+- [hh.uz Itransition vacancies](https://hh.uz/search/vacancy?text=Itransition&area=97)

@@ -48,9 +48,34 @@
 
 ## 求人用語の使われ方 — intern
 
-**`intern` は学生向けの枠だけを指さない。** 未経験者向けの求人枠としても使われる。
+**`intern` は学生向けの枠だけを指さない。** 未経験者向けの求人枠としても使われ、採用枠ではなく無給の講習のこともある。
 
-> この項目の出典は公開資料ではない。現地事情として共有された内容。
+### 無給の講習である例 — Itransition
+
+hh.uz に求人として並ぶ `intern` が、採用枠ではなく無給の講習であることがある。Itransition はウズベキスタンで13件の求人を出していて、そのうち4件がこれ（2026年11月29日時点）。掲載状況は [求人サイト](job-platforms.md)。
+
+| 求人 | 掲載元 |
+|---|---|
+| [Intern .NET Developer](https://hh.uz/vacancy/134880338) | Itransition |
+| [Intern Front-end Developer](https://hh.uz/vacancy/134880323) | Itransition |
+| [Software QA Engineer Intern](https://hh.uz/vacancy/139928583) | a1qa（ООО ITRANSITION） |
+| [Software QA Engineer/Intern (AI-Powered)](https://hh.uz/vacancy/139545583) | a1qa（ООО ITRANSITION） |
+
+求人票に書かれていること。
+
+- `бесплатная стажировка` / `free internship program` — 無給
+- 参加には選抜試験（`отборочное тестирование` / `selection test`）の通過が必要
+- 内容は講義、実習、自習、チーム開発、Web アプリケーションの制作
+- 経験欄は `не требуется`、給与欄は空
+- .NET と Frontend はロシア語の流暢さが必須。QA は英語 Intermediate
+- 「Мы предлагаем / We offer」に並ぶ給与、昇級制度、英語講座、スポーツ補助は社員向けの待遇
+
+**修了後に採用するとは書かれていない。** 求人票が約束しているのは講習への参加だけ。
+
+> 次の2点は公開資料ではなく、現地事情として共有された内容。
+>
+> - `intern` が未経験者向けの求人枠としても使われること。
+> - 選抜試験に通って講習を修了しても、採用の確約ではないこと。資格に近く、実際の案件と合う求人が出るまで待つ。
 
 ---
 
@@ -61,3 +86,4 @@
 - [Uzbekistan — E-Invoicing & E-Reporting Country Booklet（VATupdate）](https://www.vatupdate.com/2026/07/09/uzbekistan-e-invoicing-e-reporting-country-booklet/)
 - [Electronic tax services in Uzbekistan（tax-legal.uz）](https://tax-legal.uz/en/electronic-tax-services/)
 - [IT Park 加盟教育企業への補助（it-park.uz）](https://www.it-park.uz/en/itpark/news/the-contribution-of-resident-educational-companies-to-the-it-sector-of-uzbekistan)
+- [hh.uz Itransition の求人](https://hh.uz/search/vacancy?text=Itransition&area=97)

@@ -14,7 +14,7 @@
 - [ウズベキスタン固有の事情](country-specific.md) — IT Park、Azure の弱さ、1C と Soliq / Didox、Telegram、通貨、求人用語
 - [技術スタックの動向](techstack-trend.md) — 開発者調査による言語・フレームワーク・クラウドの利用率
 - [給与](salary.md) — 集計ごとの値と、なぜぶれるか
-- [求人サイト](job-platforms.md) — 集約サイトと Telegram チャンネル
+- [求人サイト](job-platforms.md) — hh.uz、it-jobs.uz、Telegram チャンネルの掲載数と、実際の求人リスト
 - [その他](others.md) — 仕事で使う言語
 - [ポートフォリオ](portfolio(blank).md) — 未執筆
 - [応募書類](resume(blank).md) — 未執筆

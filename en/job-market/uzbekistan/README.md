@@ -14,7 +14,7 @@ Getting an IT job in Uzbekistan. Every figure on these pages carries its source 
 - [Country-Specific Factors](country-specific.md) — IT Park, the weak position of Azure, 1C and Soliq / Didox, Telegram, currency, job-ad vocabulary
 - [Tech Stack Trend](techstack-trend.md) — language, framework and cloud usage from the developer survey
 - [Salary](salary.md) — what each aggregate reports, and why they diverge
-- [Job Platforms](job-platforms.md) — the aggregator site and the Telegram channels
+- [Job Platforms](job-platforms.md) — listing counts on hh.uz, it-jobs.uz and the Telegram channels, and the live job list
 - [Others](others.md) — the languages used at work
 - [Portfolio](portfolio(blank).md) — not written yet
 - [Resume](resume(blank).md) — not written yet

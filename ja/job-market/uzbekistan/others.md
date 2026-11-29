@@ -23,5 +23,5 @@
 ## 出典
 
 - [Entering markets in Kazakhstan and Uzbekistan（Invest Foresight）](https://investforesight.com/entering-markets-in-kazakhstan-and-uzbekistan/)
-- [UzDev Jobs（TGStat）](https://uz.tgstat.com/en/channel/@uzdev_jobs)
+- [UzDev Jobs – IT Jobs（TgJob.uz）](https://tgjob.uz/cyrl/channels/1369116843)
 - [Uzbekistan emerging as global hub for technology outsourcing（APP）](https://www.app.com.pk/business/uzbekistan-emerging-as-global-hub-for-technology-outsourcing/)
