@@ -6,5 +6,5 @@ Kung ano talaga ang hinahanap ng mga employer, bawat bansa. Isang folder kada ba
 
 ## Mga Paksa
 
-- [Japan](japan/) — 🇯🇵 SIer, mga product company, at ang stack na hinahanap ng bawat isa
+- [Japan](japan/) — 🇯🇵 laki ng sektor, SES at multi-tier subcontracting, tech stack, salary, job platforms
 - [Uzbekistan](uzbekistan/) — 🇺🇿 country overview, country-specific factors, tech stack, salary, job platforms

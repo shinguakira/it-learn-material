@@ -6,14 +6,14 @@
 
 ## トピック
 
-- [国の概況](country-overview(blank).md) — 未執筆
-- [日本固有の事情](country-specific.md) — 企業の種類。SIer / SES、自社サービス、メガベンチャー、外資系
+- [国の概況](country-overview.md) — 情報通信業と情報サービス業の就業者数、人材の需給見通し
+- [日本固有の事情](country-specific.md) — 企業の種類、SES と準委任・派遣・請負の違い、偽装請負、多重下請け構造
 - [技術スタックの動向](techstack-trend.md) — バックエンド、フロントエンド、モバイル、インフラ
-- [給与](salary(blank).md) — 未執筆
-- [求人サイト](job-platforms(blank).md) — 未執筆
-- [その他](others(blank).md) — 未執筆
-- [ポートフォリオ](portfolio(blank).md) — 未執筆
+- [給与](salary.md) — 公的統計の職種別平均年収と、転職サービスの自社実績
+- [求人サイト](job-platforms.md) — doda、ハローワーク、Forkwell の掲載数とスカウト型
+- [エージェント](recruiters.md) — レバテックキャリア、ギークリー、type、リクルートエージェントの求人数と LinkedIn の位置
+- [選考の流れ](interview-process.md) — 面談の回数、HireRoo などのコーディングテスト
+- [ポートフォリオ](portfolio.md) — Findy のスキル偏差値、LAPRAS の技術力スコア
+- [その他](others.md) — Qiita、Zenn、connpass
+- [国外から働く](work-from-abroad.md) — 日本在住の条件と、クラウドソーシングという例外
 - [応募書類](resume(blank).md) — 未執筆
-- [エージェント](recruiters(blank).md) — 未執筆
-- [選考の流れ](interview-process(blank).md) — 未執筆
-- [国外から働く](work-from-abroad(blank).md) — 未執筆

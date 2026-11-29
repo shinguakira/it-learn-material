@@ -96,7 +96,7 @@ tgjob.uz で最大の求人チャンネルは一般職。`@ishchi_bor_kerak_tosh
 
 ### 名簿に無いもの
 
-「IT Jobs Tashkent」と「Uzbekistan IT Jobs」（`@ITjobs_Uzbekistan`）は tgjob.uz の441チャンネルに無い。TGStat は自動取得を403で拒否するため、こちらでも確認できない。
+「IT Jobs Tashkent」と「Uzbekistan IT Jobs」（`@ITjobs_Uzbekistan`）は tgjob.uz の441チャンネルに無い。
 
 ---
 

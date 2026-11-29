@@ -6,5 +6,5 @@ What employers actually hire for, country by country. One folder per country.
 
 ## Topics
 
-- [Japan](japan/) — 🇯🇵 SIer, product companies, and the stacks each hires for
+- [Japan](japan/) — 🇯🇵 the size of the sector, SES and multi-tier subcontracting, tech stack, salary, job platforms
 - [Uzbekistan](uzbekistan/) — 🇺🇿 country overview, country-specific factors, tech stack, salary, job platforms

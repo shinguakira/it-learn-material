@@ -96,7 +96,7 @@ The largest job channels on tgjob.uz are general. `@ishchi_bor_kerak_toshkent` h
 
 ### Not in the directory
 
-"IT Jobs Tashkent" and "Uzbekistan IT Jobs" (`@ITjobs_Uzbekistan`) are not among the 441 channels on tgjob.uz. TGStat refuses automated fetches with a 403, so they cannot be checked there either.
+"IT Jobs Tashkent" and "Uzbekistan IT Jobs" (`@ITjobs_Uzbekistan`) are not among the 441 channels on tgjob.uz.
 
 ---
 

@@ -96,7 +96,7 @@ Ang pinakamalaking job channel sa tgjob.uz ay pangkalahatan. May 1.0M subscriber
 
 ### Wala sa direktoryo
 
-Ang "IT Jobs Tashkent" at ang "Uzbekistan IT Jobs" (`@ITjobs_Uzbekistan`) ay wala sa 441 channel ng tgjob.uz. Tinatanggihan ng TGStat ang awtomatikong pagkuha gamit ang 403, kaya hindi rin ito masuri doon.
+Ang "IT Jobs Tashkent" at ang "Uzbekistan IT Jobs" (`@ITjobs_Uzbekistan`) ay wala sa 441 channel ng tgjob.uz.
 
 ---
 
