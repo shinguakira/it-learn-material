@@ -1,6 +1,6 @@
-# Tech Stack — Japan
+# Tech Stack Trend — Japan
 
-[← Bumalik sa Japan](README.md) | [← Bumalik sa Job Market](../README.md)
+[← Bumalik sa Japan](README.md)
 
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -11,31 +11,7 @@
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
-Kung ano ang hinahanap ng mga employer sa Japan. Hindi gaanong ang stack ang mahalaga kundi ang **uri ng kompanya** na papasukan mo — magkaibang-magkaiba ang trabaho sa isang SIer at sa isang product company kahit pareho ang job title. Doon tayo magsimula.
-
----
-
-## Mga uri ng kompanya
-
-### SIer / SES — 受託開発・客先常駐
-Mga contractor na gumagawa ng system para sa ibang kompanya, madalas naka-station sa site ng kliyente. Ito ang pinakamalaking grupo ng employer pagdating sa bilang ng tao.
-Java na naka-Spring Boot, Oracle o SQL Server, waterfall process, at matagal nang buhay na legacy code.
-Pinakamadaling pasukan; pinakakaunti ang exposure sa modernong tooling.
-
-### 自社サービス — mga product company
-Mga kompanyang may sariling produkto, kaya sila mismo ang pumipili ng stack.
-Ruby on Rails, PHP/Laravel, Go, TypeScript. Normal dito ang Git, code review, at CI.
-Nandito ang karamihan ng modernong web development, at ito ang pangarap ng halos lahat ng career changer.
-
-### メガベンチャー — malalaking tech firm
-Mercari, CyberAgent, DeNA, LINEヤフー, Rakuten at mga katulad.
-Go at Kotlin sa backend, TypeScript at React sa frontend, Kubernetes sa ilalim.
-Pinakamahirap pasukan, pinakamalakas ang engineering culture, at pinakamataas ang sahod maliban sa 外資系.
-
-### 外資系 — mga foreign-affiliated
-Google, AWS, Microsoft, Indeed at iba pang may opisina sa Japan.
-Standard na global na stack; **English ang totoong requirement**, hindi ang partikular na framework.
-Pinakamataas ang bayad, pinakakaunti ang bakante.
+Kung ano ang hinahanap ng mga employer sa Japan. Hindi gaanong ang stack ang mahalaga kundi ang **uri ng kompanya** na papasukan mo — magkaibang-magkaiba ang trabaho sa isang SIer at sa isang product company kahit pareho ang job title. Doon tayo magsimula. Ang mga uri ng kompanya ay nasa [Country-Specific Factors](country-specific.md).
 
 ---
 
