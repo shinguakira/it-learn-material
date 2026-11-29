@@ -2,22 +2,22 @@
 
 [← Bumalik sa Job Market](../README.md)
 
-Wala pang nakasulat. Kinokolekta pa lang ang mga hilaw na research note, at walang ilalathala rito hangga't hindi nasusuri ang mga ito.
+Kung paano makakuha ng IT job sa Uzbekistan. May sanggunian at petsa ang bawat numero sa mga pahinang ito.
 
-## Nasaan ang mga note
+![Data](https://img.shields.io/badge/data-sourced-brightgreen?style=flat-square)
 
-Ang mga note ay nasa wikang Hapon, mga muling pagbuo ng mga naunang usapan, at nakatago nang hindi binabago sa [`ja/job-market/uzbekistan/`](../../../ja/job-market/uzbekistan/README.md). Lahat ng filename doon ay nagsisimula sa `NEEDS-CHECK-`, na tanda na hindi pa magagamit ang laman bilang panturo sa kasalukuyang anyo nito.
-
-Sakop nila ang karaniwang kita at laki ng IT market, mga salary band at placement rate ng mga paaralan, labor migration kumpara sa pagpapalakas ng lokal na IT, gastos sa pagkuha ng lokal na IT sales, mga industriyang sulit i-digitalize, mga RAG chatbot vendor, at mga modelo ng kontrata.
-
-Ang mga numero sa loob — sahod, placement rate, konsentrasyon ng job posting, hatian ng export — ay hindi na muling sinuri noong isinulat ang mga note, at hindi alam kung anong taon ang pinagkunan.
-
-## Bago ilathala ang kahit ano rito
-
-- **May dalawang note na may pangalan ng totoong tao.** Ang isa ay pagtatasa sa isang pinangalanang kandidato sa interview; hindi ito dapat ilathala bilang panturong materyal.
-- Ang anumang numerong makakapasok sa isang pahina ay kailangang bigyan ng bagong sanggunian.
-- Panatilihin ang pagkakaibang iginiit ng mga orihinal na note: ang makikita sa search ay hindi katumbas ng karaniwang ginagawa sa lugar mismo.
+---
 
 ## Mga Paksa
 
-*Idadagdag kapag nasuri na ang mga note.*
+- [Country Overview](country-overview.md) — mga indicator na maihahambing sa ibang bansa: sambahayan, bahagi ng ICT sa employment, laki ng IT Park, saan napupunta ang export, placement rate
+- [Country-Specific Factors](country-specific.md) — IT Park, mahina ang Azure, 1C at Soliq / Didox, Telegram, pera, bokabularyo sa job ad
+- [Tech Stack Trend](techstack-trend.md) — paggamit ng language, framework at cloud ayon sa developer survey
+- [Salary](salary.md) — ang iniulat ng bawat aggregate, at bakit magkalayo ang mga ito
+- [Job Platforms](job-platforms.md) — ang aggregator site at ang mga Telegram channel
+- [Others](others.md) — ang mga wikang gamit sa trabaho
+- [Portfolio](portfolio(blank).md) — hindi pa naisulat
+- [Resume](resume(blank).md) — hindi pa naisulat
+- [Recruiters](recruiters(blank).md) — hindi pa naisulat
+- [Interview Process](interview-process(blank).md) — hindi pa naisulat
+- [Work From Abroad](work-from-abroad(blank).md) — hindi pa naisulat

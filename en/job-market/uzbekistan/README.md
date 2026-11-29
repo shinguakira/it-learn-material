@@ -2,22 +2,22 @@
 
 [← Back to Job Market](../README.md)
 
-Not written yet. Raw research notes are being gathered first, and nothing is published here until they have been checked.
+Getting an IT job in Uzbekistan. Every figure on these pages carries its source and the date it refers to.
 
-## Where the notes are
+![Data](https://img.shields.io/badge/data-sourced-brightgreen?style=flat-square)
 
-The notes are Japanese-language reconstructions of earlier conversations, kept unedited in [`ja/job-market/uzbekistan/`](../../../ja/job-market/uzbekistan/README.md). Every filename there starts with `NEEDS-CHECK-`, which marks material that cannot be used as teaching content as it stands.
-
-They cover average income and the size of the IT market, salary bands and school placement rates, labour migration versus building domestic IT, local IT sales hiring costs, industries worth digitalising, RAG chatbot vendors, and contract models.
-
-Figures in them — salaries, placement rates, job concentration, export mix — were not re-verified when the notes were written, and their source years are unknown.
-
-## Before anything here is published
-
-- **Two of the notes name real individuals.** One is a hiring assessment of a named interview candidate; it must not be republished as teaching material.
-- Any figure that survives into a page needs a fresh source attached.
-- Keep the distinction the original notes insisted on: what is findable in a search is not the same as what is standard practice locally.
+---
 
 ## Topics
 
-*To be added once the notes are checked.*
+- [Country Overview](country-overview.md) — indicators that compare against other countries: households, ICT's share of employment, the size of IT Park, export destinations, placement rates
+- [Country-Specific Factors](country-specific.md) — IT Park, the weak position of Azure, 1C and Soliq / Didox, Telegram, currency, job-ad vocabulary
+- [Tech Stack Trend](techstack-trend.md) — language, framework and cloud usage from the developer survey
+- [Salary](salary.md) — what each aggregate reports, and why they diverge
+- [Job Platforms](job-platforms.md) — the aggregator site and the Telegram channels
+- [Others](others.md) — the languages used at work
+- [Portfolio](portfolio(blank).md) — not written yet
+- [Resume](resume(blank).md) — not written yet
+- [Recruiters](recruiters(blank).md) — not written yet
+- [Interview Process](interview-process(blank).md) — not written yet
+- [Work From Abroad](work-from-abroad(blank).md) — not written yet

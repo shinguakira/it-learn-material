@@ -17,7 +17,7 @@ Inside each language folder, material is grouped by section, and `README.md` at 
 | Folder | Holds |
 |--------|-------|
 | `dev/` | Web development — the learning guide and all reference pages |
-| `job-market/` | What employers hire for, one folder per country — `japan/` so far |
+| `job-market/` | What employers hire for, one folder per country — `japan/` and `uzbekistan/` |
 | `product-idea/` | How to think about what to build, and how it earns |
 
 `sync.go` mirrors the folder structure of `en/` into `ja/` and `ph/`, creating placeholder pages for anything not translated yet.
@@ -48,13 +48,17 @@ Filipino readers learn about Qiita in Filipino. Japanese readers learn about Phi
 
 `sync.go` writes `*Translation pending...*` stubs so that new `en/` pages show up in every language folder immediately. That marker means **"pre-existing backlog"**, not "acceptable end state for new work". Anything you create must be real content in all three folders before you are done.
 
+### Pages left blank on purpose
+
+A page the maintainer asked for but has not written yet carries `(blank)` in its filename — `portfolio(blank).md`, `resume(blank).md`. The body is the title, the breadcrumb, and one line saying it is not written. These are not placeholders to fill in: leave them blank until the maintainer asks for the content, and keep the `(blank)` suffix in all three language folders.
+
 ### Raw research notes
 
-`ja/job-market/uzbekistan/` holds unedited Japanese notes whose filenames begin with `NEEDS-CHECK-`. They are source material awaiting verification, not pages.
+The Uzbekistan pages were written from Japanese research notes whose filenames began with `NEEDS-CHECK-`. **Those notes have been deleted; they survive only in git history.** No page cites them any more — every figure on those pages now carries a published source and the date it refers to, listed under a `## Sources` heading on the page itself.
 
-They deliberately exist in one language folder only, so `go run .` reports them as orphans under `[JA]`. **Those nine orphan warnings are expected** — they are the one exception to the "no orphan warnings" check below. Do not mirror them into `en/` or `ph/`, and do not translate them. When a note has been verified, write a real page from it in all three languages and delete the note.
+Two of the notes named real individuals, one being a hiring assessment of a named interview candidate. Neither may be republished as teaching material.
 
-Two of them name real individuals, one being a hiring assessment of a named interview candidate. Neither may be republished as teaching material.
+`go run .` reports no orphans now. If it ever reports one again, that is a real problem and not an expected exception.
 
 ---
 
@@ -68,6 +72,20 @@ Two of them name real individuals, one being a hiring assessment of a named inte
    - `en/dev/README.md`, `ja/dev/README.md`, `ph/dev/README.md` — the section list
    - the parent folder's `README.md` in each language
 5. Run `go run .` again and confirm `All language folders are in sync!` with no orphan warnings.
+
+---
+
+## Write only what was asked for
+
+Pages carry facts. Nothing else. Length is not a measure of quality.
+
+**Build exactly the set of pages the user named.** If they list files, that list is complete — do not add the ones you suggested and they left out. Ask before adding one.
+
+**Do not add sections the user did not ask for.** No "What is not established here", no "What to confirm locally", no "Things to watch out for", no "Why this page exists", and no advice sections such as "how to judge a vendor", "how to read the numbers" or "how to choose your first job". A list of what you did not research is not content.
+
+**Do not hedge in prose.** No "possibly", "presumably", "this is an inference", "we did not check this". If the source is unverified, one line under the title says so and that is the entire treatment.
+
+**Do not restate.** One fact lives in one place; other pages link to it.
 
 ---
 

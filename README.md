@@ -26,6 +26,7 @@ A comprehensive web development learning resource available in multiple language
 One folder per country, covering what employers there actually hire for.
 
 - **Japan** — SIer vs product companies, and the tech stack each one asks for
+- **Uzbekistan** — country overview, country-specific factors, tech stack, salary, and job platforms
 
 ### Product Idea — `product-idea/`
 
