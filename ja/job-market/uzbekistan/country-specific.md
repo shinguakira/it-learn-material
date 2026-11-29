@@ -2,7 +2,7 @@
 
 [← ウズベキスタンに戻る](README.md)
 
-他の国に置き換えが効かないこと。共通の指標は [国の概況](country-overview.md)。
+他の国に置き換えが効かない制度と商習慣。IT市場と求人市場の規模は [国の概況](country-overview.md)。
 
 ![Data](https://img.shields.io/badge/data-sourced-brightgreen?style=flat-square)
 
@@ -10,9 +10,23 @@
 
 ## IT Park Uzbekistan
 
-コワーキング施設ではなく、IT企業の認定・税制優遇・輸出支援・人材育成を束ねる国策機関。輸出に向いた雇用主の多くがこの枠の中にいる。規模は [国の概況](country-overview.md)。
+コワーキング施設ではなく、IT企業の認定・税制優遇・輸出支援・人材育成を束ねる国策機関。輸出に向いた雇用主の多くがこの枠の中にいる。他の国に同じ器は無いので、求人の探し方がここだけ変わる。
 
-国が教育企業に、就職させた修了者1人あたり最大2,000ドルを補助している。教育から就職、輸出企業への配置までを政策でつないでいる。
+| 指標 | 値 | 時点 |
+|---|---|---|
+| 加盟企業 | 2,846社 | 2025年5月 |
+| うち輸出向け | 750社 | 2025年8月 |
+| うち外国企業 | 800社 | 2025年8月 |
+| 輸出向け加盟企業の従業者 | 17,600人 | 2025年8月 |
+| 居住企業の雇用 | 36,300人 | UNDP 調査 |
+
+加盟企業は2,846社ある一方、輸出向けは750社。外国企業の800社は、加盟企業の3割弱にあたる。
+
+### 教育企業への補助
+
+**国が教育企業に、ITeS 企業へ就職させた修了者1人あたり最大2,000ドルを補助している。** 教育から就職、輸出企業への配置までを政策でつないでいる。
+
+教育企業が就職実績を多く報告する金銭的理由がここにある。加盟教育企業の就職率は [国の概況](country-overview.md)。
 
 ---
 
@@ -35,6 +49,8 @@
 ## Telegram が業務の窓口になる
 
 現地のソフトウェア会社は、受注、通知、CRM のリード獲得を **Telegram ボット**で実装する構成を標準の選択肢として提示している。会計事務所も連絡先に Telegram を載せる。
+
+求人も Telegram チャンネルに出る。チャンネルごとの登録者数と投稿頻度は [求人サイト](job-platforms.md)。
 
 ただし「何割の企業が Telegram を業務に使っているか」の統計は公表されていない。ボットの実装が商品として並んでいるという事実までが確認できる範囲。
 
@@ -82,8 +98,11 @@ hh.uz に求人として並ぶ `intern` が、採用枠ではなく無給の講�
 ## 出典
 
 - [State of Dev in Uzbekistan 2025](https://stateofdev.uz/)
+- [IT Park 加盟社数（gov.uz）](https://gov.uz/en/digital/news/view/59962)
+- [2025年8月の加盟状況（outsource.gov.uz）](https://www.outsource.gov.uz/en/media/in-august-it-park-admitted-82-new-exporters)
+- [Digital Economy of Uzbekistan（UNDP）](https://www.undp.org/sites/g/files/zskgke326/files/2025-05/uz_digital-economy-study_eng.pdf)
+- [IT Park 加盟教育企業への補助（it-park.uz）](https://www.it-park.uz/en/itpark/news/the-contribution-of-resident-educational-companies-to-the-it-sector-of-uzbekistan)
 - [Odoo vs 1C: Which Is Better for Business in Uzbekistan?（Deep Vision）](https://deepvision.uz/en/blog/odoo-vs-1c-taqqoslash)
 - [Uzbekistan — E-Invoicing & E-Reporting Country Booklet（VATupdate）](https://www.vatupdate.com/2026/07/09/uzbekistan-e-invoicing-e-reporting-country-booklet/)
 - [Electronic tax services in Uzbekistan（tax-legal.uz）](https://tax-legal.uz/en/electronic-tax-services/)
-- [IT Park 加盟教育企業への補助（it-park.uz）](https://www.it-park.uz/en/itpark/news/the-contribution-of-resident-educational-companies-to-the-it-sector-of-uzbekistan)
 - [hh.uz Itransition の求人](https://hh.uz/search/vacancy?text=Itransition&area=97)

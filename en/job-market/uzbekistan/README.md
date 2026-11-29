@@ -10,8 +10,8 @@ Getting an IT job in Uzbekistan. Every figure on these pages carries its source 
 
 ## Topics
 
-- [Country Overview](country-overview.md) — indicators that compare against other countries: households, ICT's share of employment, the size of IT Park, export destinations, placement rates
-- [Country-Specific Factors](country-specific.md) — IT Park, the weak position of Azure, 1C and Soliq / Didox, Telegram, currency, job-ad vocabulary
+- [Country Overview](country-overview.md) — the size of the IT and job market: ICT employment, exports and their destinations, where the jobs sit, placement rates
+- [Country-Specific Factors](country-specific.md) — the size of IT Park and its subsidy, the weak position of Azure, 1C and Soliq / Didox, Telegram, currency, what intern means
 - [Tech Stack Trend](techstack-trend.md) — language, framework and cloud usage from the developer survey
 - [Salary](salary.md) — what each aggregate reports, and why they diverge
 - [Job Platforms](job-platforms.md) — listing counts on hh.uz, it-jobs.uz and the Telegram channels, and the live job list

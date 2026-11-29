@@ -2,7 +2,7 @@
 
 [← Bumalik sa Uzbekistan](README.md)
 
-Ang mga bagay na hindi maiaangkop sa ibang bansa. Ang mga indicator na maihahambing ay nasa [Country Overview](country-overview.md).
+Ang mga institusyon at kaugalian sa negosyo na hindi maiaangkop sa ibang bansa. Ang laki ng IT market at ng job market ay nasa [Country Overview](country-overview.md).
 
 ![Data](https://img.shields.io/badge/data-sourced-brightgreen?style=flat-square)
 
@@ -10,9 +10,23 @@ Ang mga bagay na hindi maiaangkop sa ibang bansa. Ang mga indicator na maihahamb
 
 ## IT Park Uzbekistan
 
-Hindi ito coworking space kundi isang ahensya ng estado na pinagsasama ang accreditation ng kompanya, tax relief, suporta sa export at pagsasanay. Nasa loob ng balangkas na ito ang malaking bahagi ng mga employer na nakatuon sa export. Ang laki nito ay nasa [Country Overview](country-overview.md).
+Hindi ito coworking space kundi isang ahensya ng estado na pinagsasama ang accreditation ng kompanya, tax relief, suporta sa export at pagsasanay. Nasa loob ng balangkas na ito ang malaking bahagi ng mga employer na nakatuon sa export. Walang ganitong sasakyan sa ibang bansa, kaya dito lamang nagbabago ang paraan ng paghahanap ng bakante.
 
-Sinusubsidyuhan ng estado ang mga education company ng hanggang USD 2,000 para sa bawat nakatapos na naipasok nila sa trabaho. Pinag-uugnay ng polisiya ang pagsasanay, pagtanggap sa trabaho at paglalagay sa mga kompanyang nag-export.
+| Indicator | Halaga | Petsa |
+|---|---|---|
+| Mga miyembrong kompanya | 2,846 | Mayo 2025 |
+| Mula rito, nag-export | 750 | Ago 2025 |
+| Mula rito, pag-aari ng dayuhan | 800 | Ago 2025 |
+| Mga taong nagtatrabaho sa mga miyembrong nag-export | 17,600 | Ago 2025 |
+| Trabaho sa mga resident company | 36,300 | pag-aaral ng UNDP |
+
+May 2,846 na miyembrong kompanya ngunit 750 lamang ang nag-export. Ang 800 na pag-aari ng dayuhan ay bahagyang mas mababa sa katlo ng kabuuang miyembro.
+
+### Ang subsidiya sa mga education company
+
+**Sinusubsidyuhan ng estado ang mga education company ng hanggang USD 2,000 para sa bawat nakatapos na naipasok sa isang ITeS company.** Pinag-uugnay ng polisiya ang pagsasanay, pagtanggap sa trabaho at paglalagay sa mga kompanyang nag-export.
+
+Dito nanggagaling ang pinansyal na dahilan para mag-ulat ng mataas na placement. Ang placement rate sa mga miyembrong education company ay nasa [Country Overview](country-overview.md).
 
 ---
 
@@ -35,6 +49,8 @@ Kapag nakita mo ang mga pangalang ito sa isang job ad, domestic business system 
 ## Nagiging daluyan ng negosyo ang Telegram
 
 Ang mga lokal na software company ay nag-aalok ng **Telegram bot** bilang standard na opsyon para sa pagtanggap ng order, pagpapadala ng notification at paghuli ng CRM lead. Inilalagay din ng mga accounting firm ang Telegram sa contact details nila.
+
+Nakapost din sa Telegram ang mga bakante. Ang bilang ng subscriber at ang dalas ng post kada channel ay nasa [Job Platforms](job-platforms.md).
 
 Walang inilalabas na estadistika kung ilang porsyento ng mga kompanya ang gumagamit ng Telegram sa operasyon nila. Ang matitiyak ay ipinagbibili ang bot implementation bilang produkto.
 
@@ -82,8 +98,11 @@ Ang nakasaad sa mga posting:
 ## Mga Sanggunian
 
 - [State of Dev in Uzbekistan 2025](https://stateofdev.uz/)
+- [Bilang ng miyembro ng IT Park (gov.uz)](https://gov.uz/en/digital/news/view/59962)
+- [Pagtanggap ng IT Park, Agosto 2025 (outsource.gov.uz)](https://www.outsource.gov.uz/en/media/in-august-it-park-admitted-82-new-exporters)
+- [Digital Economy of Uzbekistan (UNDP)](https://www.undp.org/sites/g/files/zskgke326/files/2025-05/uz_digital-economy-study_eng.pdf)
+- [Subsidiya sa mga education company na miyembro ng IT Park (it-park.uz)](https://www.it-park.uz/en/itpark/news/the-contribution-of-resident-educational-companies-to-the-it-sector-of-uzbekistan)
 - [Odoo vs 1C: Which Is Better for Business in Uzbekistan? (Deep Vision)](https://deepvision.uz/en/blog/odoo-vs-1c-taqqoslash)
 - [Uzbekistan — E-Invoicing & E-Reporting Country Booklet (VATupdate)](https://www.vatupdate.com/2026/07/09/uzbekistan-e-invoicing-e-reporting-country-booklet/)
 - [Electronic tax services in Uzbekistan (tax-legal.uz)](https://tax-legal.uz/en/electronic-tax-services/)
-- [Subsidiya sa mga education company na miyembro ng IT Park (it-park.uz)](https://www.it-park.uz/en/itpark/news/the-contribution-of-resident-educational-companies-to-the-it-sector-of-uzbekistan)
 - [hh.uz mga bakante ng Itransition](https://hh.uz/search/vacancy?text=Itransition&area=97)

@@ -10,8 +10,8 @@
 
 ## トピック
 
-- [国の概況](country-overview.md) — 他の国と同じ観点で比べられる指標。世帯、ICT の就業者比率、IT Park の規模、輸出先、就職率
-- [ウズベキスタン固有の事情](country-specific.md) — IT Park、Azure の弱さ、1C と Soliq / Didox、Telegram、通貨、求人用語
+- [国の概況](country-overview.md) — IT市場と求人市場の規模。ICT の就業者、輸出額と輸出先、求人の地理的集中、就職率
+- [ウズベキスタン固有の事情](country-specific.md) — IT Park の規模と補助、Azure の弱さ、1C と Soliq / Didox、Telegram、通貨、intern の意味
 - [技術スタックの動向](techstack-trend.md) — 開発者調査による言語・フレームワーク・クラウドの利用率
 - [給与](salary.md) — 集計ごとの値と、なぜぶれるか
 - [求人サイト](job-platforms.md) — hh.uz、it-jobs.uz、Telegram チャンネルの掲載数と、実際の求人リスト
